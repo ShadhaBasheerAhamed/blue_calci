@@ -1,0 +1,92 @@
+/* src/App.css */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* Medical Field-ku suit aagura mild Hospital Blue background */
+  background-color: #dbeafe; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator-container {
+  /* Dark Blue - Doctor coat color madhiri professional look */
+  background-color: #1e40af; 
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(30, 64, 175, 0.3);
+  width: 320px;
+  /* Oru chinna white border clean look-kaga */
+  border: 4px solid #ffffff;
+}
+
+.display {
+  background-color: #ffffff;
+  color: #1e40af;
+  padding: 25px;
+  font-size: 2.8rem;
+  text-align: right;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  min-height: 50px;
+  font-weight: bold;
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.1);
+  letter-spacing: 2px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  padding: 18px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  
+  /* Neenga keta "White Tabs" styling */
+  background-color: #ffffff; 
+  color: #1e40af; /* Text color dark blue */
+  
+  font-weight: bold;
+  box-shadow: 0 4px 0 #bfdbfe; /* 3D effect light blue la */
+}
+
+button:hover {
+  background-color: #f8fafc;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #bfdbfe;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #bfdbfe;
+}
+
+/* Operators ( + - * / ) konjam vidhyasama kaata */
+button.operator {
+  background-color: #dbeafe; /* Light Blue background */
+  color: #1e40af;
+  box-shadow: 0 4px 0 #93c5fd;
+}
+
+/* Clear Button - Emergency Red */
+button.clear {
+  background-color: #ef4444; 
+  color: white;
+  grid-column: span 2;
+  box-shadow: 0 4px 0 #b91c1c;
+}
+
+/* Equal Button - Medical Green (Success/Result) */
+button.equal {
+  background-color: #10b981; 
+  color: white;
+  grid-column: span 2;
+  box-shadow: 0 4px 0 #047857;
+}
